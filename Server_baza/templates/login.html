@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body { background: #1a1a1a; color: white; font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .box { background: #222; width: 300px; margin: auto; padding: 20px; border-radius: 15px; border: 1px solid #333; }
+        input { width: 90%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+        button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; width: 100%; }
+        a { color: #888; text-decoration: none; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Autentificare</h2>
+        <form method="POST">
+            <input type="text" name="username" placeholder="Utilizator" required>
+            <input type="password" name="password" placeholder="Parolă" required>
+            <button type="submit">Intră în Dashboard</button>
+        </form>
+        <br>
+        <a href="/signup">Nu ai cont? Creează unul aici</a>
+    </div>
+</body>
+</html>
